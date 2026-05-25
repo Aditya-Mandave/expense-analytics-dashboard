@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/expense-analytics-dashboard/static/css/main.e6c13ad2.css",
+    "main.js": "/expense-analytics-dashboard/static/js/main.e2c00c78.js",
+    "static/js/453.cb9d4415.chunk.js": "/expense-analytics-dashboard/static/js/453.cb9d4415.chunk.js",
+    "index.html": "/expense-analytics-dashboard/index.html",
+    "main.e6c13ad2.css.map": "/expense-analytics-dashboard/static/css/main.e6c13ad2.css.map",
+    "main.e2c00c78.js.map": "/expense-analytics-dashboard/static/js/main.e2c00c78.js.map",
+    "453.cb9d4415.chunk.js.map": "/expense-analytics-dashboard/static/js/453.cb9d4415.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e2c00c78.js"
+  ]
+}
